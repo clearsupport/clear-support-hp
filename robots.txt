@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://clearsupport.github.io/clear-support-hp/sitemap.xml
+Sitemap: https://clearsupport.co.jp/sitemap.xml
